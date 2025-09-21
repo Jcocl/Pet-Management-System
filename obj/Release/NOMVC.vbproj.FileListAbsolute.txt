@@ -1,0 +1,15 @@
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\bin\Release\NOMVC.exe.config
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\bin\Release\NOMVC.exe
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\bin\Release\NOMVC.pdb
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\bin\Release\NOMVC.xml
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\bin\Release\FontAwesome.Sharp.dll
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.vbproj.AssemblyReference.cache
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.Form1.resources
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.Form2.resources
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.Resources.resources
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.vbproj.GenerateResource.cache
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.vbproj.CoreCompileInputs.cache
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.vbproj.Up2Date
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.exe
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.xml
+C:\Users\jcocl\source\repos\NOMVC\NOMVC\obj\Release\NOMVC.pdb
